@@ -1,0 +1,830 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BE2DD31CB4374AC116BEECB7 /* Pods_IMDBTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 754B0BBFDCACCB8286E0ED77 /* Pods_IMDBTests.framework */; };
+		C29267F7D32478C8A0CDE109 /* Pods_IMDB_IMDBUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FB991C56AC28F383117F53D4 /* Pods_IMDB_IMDBUITests.framework */; };
+		F2376A119F63545480B3A7BF /* Pods_IMDB.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E9753526FF35F5021A6C548D /* Pods_IMDB.framework */; };
+		FABA14C5285E65EF00C9B82F /* IMDBApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA14C4285E65EF00C9B82F /* IMDBApp.swift */; };
+		FABA14C7285E65EF00C9B82F /* MovieListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA14C6285E65EF00C9B82F /* MovieListView.swift */; };
+		FABA14C9285E65F100C9B82F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FABA14C8285E65F100C9B82F /* Assets.xcassets */; };
+		FABA14CC285E65F100C9B82F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FABA14CB285E65F100C9B82F /* Preview Assets.xcassets */; };
+		FABA14DB285E65F100C9B82F /* IMDBTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA14DA285E65F100C9B82F /* IMDBTests.swift */; };
+		FABA14E5285E65F100C9B82F /* IMDBUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA14E4285E65F100C9B82F /* IMDBUITests.swift */; };
+		FABA14E7285E65F200C9B82F /* IMDBUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA14E6285E65F200C9B82F /* IMDBUITestsLaunchTests.swift */; };
+		FABA14F4285E6A8F00C9B82F /* MovieListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA14F3285E6A8F00C9B82F /* MovieListViewModel.swift */; };
+		FABA14F6285E6D2600C9B82F /* MovieListViewRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA14F5285E6D2600C9B82F /* MovieListViewRow.swift */; };
+		FABA14F8285E6E2B00C9B82F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA14F7285E6E2B00C9B82F /* Models.swift */; };
+		FABA14FE285E70E200C9B82F /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA14FD285E70E200C9B82F /* APIService.swift */; };
+		FABA1503285E71CE00C9B82F /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA1502285E71CE00C9B82F /* Constants.swift */; };
+		FABA1506285E798700C9B82F /* FavouriteMoviesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA1505285E798700C9B82F /* FavouriteMoviesView.swift */; };
+		FABA1509285F90CB00C9B82F /* FavouritesListRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA1508285F90CB00C9B82F /* FavouritesListRow.swift */; };
+		FABA150B285FAF8400C9B82F /* APIServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABA150A285FAF8400C9B82F /* APIServiceTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FABA14D7285E65F100C9B82F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FABA14B9285E65EF00C9B82F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FABA14C0285E65EF00C9B82F;
+			remoteInfo = IMDB;
+		};
+		FABA14E1285E65F100C9B82F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FABA14B9285E65EF00C9B82F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FABA14C0285E65EF00C9B82F;
+			remoteInfo = IMDB;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0ACA9C6BCEDA5E506ED7BB06 /* Pods-IMDB-IMDBUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IMDB-IMDBUITests.release.xcconfig"; path = "Target Support Files/Pods-IMDB-IMDBUITests/Pods-IMDB-IMDBUITests.release.xcconfig"; sourceTree = "<group>"; };
+		5AD8CDCCC4096A18F82DB414 /* Pods-IMDBTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IMDBTests.debug.xcconfig"; path = "Target Support Files/Pods-IMDBTests/Pods-IMDBTests.debug.xcconfig"; sourceTree = "<group>"; };
+		5F39A263DF8677FBF7317DA6 /* Pods-IMDB-IMDBUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IMDB-IMDBUITests.debug.xcconfig"; path = "Target Support Files/Pods-IMDB-IMDBUITests/Pods-IMDB-IMDBUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		754B0BBFDCACCB8286E0ED77 /* Pods_IMDBTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_IMDBTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D829D860AC388D527CDA316 /* Pods-IMDB.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IMDB.debug.xcconfig"; path = "Target Support Files/Pods-IMDB/Pods-IMDB.debug.xcconfig"; sourceTree = "<group>"; };
+		E2675DE1F3740110EB395AE6 /* Pods-IMDB.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IMDB.release.xcconfig"; path = "Target Support Files/Pods-IMDB/Pods-IMDB.release.xcconfig"; sourceTree = "<group>"; };
+		E9753526FF35F5021A6C548D /* Pods_IMDB.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_IMDB.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FABA14C1285E65EF00C9B82F /* IMDB.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IMDB.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FABA14C4285E65EF00C9B82F /* IMDBApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMDBApp.swift; sourceTree = "<group>"; };
+		FABA14C6285E65EF00C9B82F /* MovieListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieListView.swift; sourceTree = "<group>"; };
+		FABA14C8285E65F100C9B82F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FABA14CB285E65F100C9B82F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		FABA14D6285E65F100C9B82F /* IMDBTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IMDBTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FABA14DA285E65F100C9B82F /* IMDBTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMDBTests.swift; sourceTree = "<group>"; };
+		FABA14E0285E65F100C9B82F /* IMDBUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IMDBUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FABA14E4285E65F100C9B82F /* IMDBUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMDBUITests.swift; sourceTree = "<group>"; };
+		FABA14E6285E65F200C9B82F /* IMDBUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMDBUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		FABA14F3285E6A8F00C9B82F /* MovieListViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MovieListViewModel.swift; sourceTree = "<group>"; };
+		FABA14F5285E6D2600C9B82F /* MovieListViewRow.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MovieListViewRow.swift; sourceTree = "<group>"; };
+		FABA14F7285E6E2B00C9B82F /* Models.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		FABA14FD285E70E200C9B82F /* APIService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		FABA1502285E71CE00C9B82F /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		FABA1505285E798700C9B82F /* FavouriteMoviesView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FavouriteMoviesView.swift; sourceTree = "<group>"; };
+		FABA1507285F17C000C9B82F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FABA1508285F90CB00C9B82F /* FavouritesListRow.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FavouritesListRow.swift; sourceTree = "<group>"; };
+		FABA150A285FAF8400C9B82F /* APIServiceTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = APIServiceTests.swift; sourceTree = "<group>"; };
+		FB991C56AC28F383117F53D4 /* Pods_IMDB_IMDBUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_IMDB_IMDBUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC28C9AF0E8328DDA8F996A4 /* Pods-IMDBTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IMDBTests.release.xcconfig"; path = "Target Support Files/Pods-IMDBTests/Pods-IMDBTests.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FABA14BE285E65EF00C9B82F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2376A119F63545480B3A7BF /* Pods_IMDB.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FABA14D3285E65F100C9B82F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE2DD31CB4374AC116BEECB7 /* Pods_IMDBTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FABA14DD285E65F100C9B82F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C29267F7D32478C8A0CDE109 /* Pods_IMDB_IMDBUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6E72610F70333222462F4E9C /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				8D829D860AC388D527CDA316 /* Pods-IMDB.debug.xcconfig */,
+				E2675DE1F3740110EB395AE6 /* Pods-IMDB.release.xcconfig */,
+				5F39A263DF8677FBF7317DA6 /* Pods-IMDB-IMDBUITests.debug.xcconfig */,
+				0ACA9C6BCEDA5E506ED7BB06 /* Pods-IMDB-IMDBUITests.release.xcconfig */,
+				5AD8CDCCC4096A18F82DB414 /* Pods-IMDBTests.debug.xcconfig */,
+				FC28C9AF0E8328DDA8F996A4 /* Pods-IMDBTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		9F53A6271975729D71F4E025 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E9753526FF35F5021A6C548D /* Pods_IMDB.framework */,
+				FB991C56AC28F383117F53D4 /* Pods_IMDB_IMDBUITests.framework */,
+				754B0BBFDCACCB8286E0ED77 /* Pods_IMDBTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FABA14B8285E65EF00C9B82F = {
+			isa = PBXGroup;
+			children = (
+				FABA14C3285E65EF00C9B82F /* IMDB */,
+				FABA14D9285E65F100C9B82F /* IMDBTests */,
+				FABA14E3285E65F100C9B82F /* IMDBUITests */,
+				FABA14C2285E65EF00C9B82F /* Products */,
+				6E72610F70333222462F4E9C /* Pods */,
+				9F53A6271975729D71F4E025 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		FABA14C2285E65EF00C9B82F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FABA14C1285E65EF00C9B82F /* IMDB.app */,
+				FABA14D6285E65F100C9B82F /* IMDBTests.xctest */,
+				FABA14E0285E65F100C9B82F /* IMDBUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FABA14C3285E65EF00C9B82F /* IMDB */ = {
+			isa = PBXGroup;
+			children = (
+				FABA1507285F17C000C9B82F /* Info.plist */,
+				FABA14C8285E65F100C9B82F /* Assets.xcassets */,
+				FABA14CA285E65F100C9B82F /* Preview Content */,
+				FABA1504285E786B00C9B82F /* App */,
+				FABA1501285E71BB00C9B82F /* Constants */,
+				FABA14FC285E6E8100C9B82F /* APIService */,
+				FABA14F9285E6E5F00C9B82F /* Models */,
+				FABA14FA285E6E7500C9B82F /* Views */,
+				FABA14FB285E6E7B00C9B82F /* ViewModels */,
+			);
+			path = IMDB;
+			sourceTree = "<group>";
+		};
+		FABA14CA285E65F100C9B82F /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				FABA14CB285E65F100C9B82F /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		FABA14D9285E65F100C9B82F /* IMDBTests */ = {
+			isa = PBXGroup;
+			children = (
+				FABA14DA285E65F100C9B82F /* IMDBTests.swift */,
+				FABA150A285FAF8400C9B82F /* APIServiceTests.swift */,
+			);
+			path = IMDBTests;
+			sourceTree = "<group>";
+		};
+		FABA14E3285E65F100C9B82F /* IMDBUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FABA14E4285E65F100C9B82F /* IMDBUITests.swift */,
+				FABA14E6285E65F200C9B82F /* IMDBUITestsLaunchTests.swift */,
+			);
+			path = IMDBUITests;
+			sourceTree = "<group>";
+		};
+		FABA14F9285E6E5F00C9B82F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FABA14F7285E6E2B00C9B82F /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FABA14FA285E6E7500C9B82F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FABA14C6285E65EF00C9B82F /* MovieListView.swift */,
+				FABA14F5285E6D2600C9B82F /* MovieListViewRow.swift */,
+				FABA1505285E798700C9B82F /* FavouriteMoviesView.swift */,
+				FABA1508285F90CB00C9B82F /* FavouritesListRow.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FABA14FB285E6E7B00C9B82F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FABA14F3285E6A8F00C9B82F /* MovieListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		FABA14FC285E6E8100C9B82F /* APIService */ = {
+			isa = PBXGroup;
+			children = (
+				FABA14FD285E70E200C9B82F /* APIService.swift */,
+			);
+			path = APIService;
+			sourceTree = "<group>";
+		};
+		FABA1501285E71BB00C9B82F /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				FABA1502285E71CE00C9B82F /* Constants.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		FABA1504285E786B00C9B82F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FABA14C4285E65EF00C9B82F /* IMDBApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FABA14C0285E65EF00C9B82F /* IMDB */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FABA14EA285E65F200C9B82F /* Build configuration list for PBXNativeTarget "IMDB" */;
+			buildPhases = (
+				D5BD1114B71ECBC00EF8D963 /* [CP] Check Pods Manifest.lock */,
+				FABA14BD285E65EF00C9B82F /* Sources */,
+				FABA14BE285E65EF00C9B82F /* Frameworks */,
+				FABA14BF285E65EF00C9B82F /* Resources */,
+				1CAF76060E414BA213CF3A00 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IMDB;
+			productName = IMDB;
+			productReference = FABA14C1285E65EF00C9B82F /* IMDB.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FABA14D5285E65F100C9B82F /* IMDBTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FABA14ED285E65F200C9B82F /* Build configuration list for PBXNativeTarget "IMDBTests" */;
+			buildPhases = (
+				72A344E5D65FDFDD8CFD7771 /* [CP] Check Pods Manifest.lock */,
+				FABA14D2285E65F100C9B82F /* Sources */,
+				FABA14D3285E65F100C9B82F /* Frameworks */,
+				FABA14D4285E65F100C9B82F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FABA14D8285E65F100C9B82F /* PBXTargetDependency */,
+			);
+			name = IMDBTests;
+			productName = IMDBTests;
+			productReference = FABA14D6285E65F100C9B82F /* IMDBTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FABA14DF285E65F100C9B82F /* IMDBUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FABA14F0285E65F200C9B82F /* Build configuration list for PBXNativeTarget "IMDBUITests" */;
+			buildPhases = (
+				0945D08BA660F4986CCFD7FB /* [CP] Check Pods Manifest.lock */,
+				FABA14DC285E65F100C9B82F /* Sources */,
+				FABA14DD285E65F100C9B82F /* Frameworks */,
+				FABA14DE285E65F100C9B82F /* Resources */,
+				D3922BC100B24D8CC7F004A1 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FABA14E2285E65F100C9B82F /* PBXTargetDependency */,
+			);
+			name = IMDBUITests;
+			productName = IMDBUITests;
+			productReference = FABA14E0285E65F100C9B82F /* IMDBUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FABA14B9285E65EF00C9B82F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1320;
+				LastUpgradeCheck = 1320;
+				TargetAttributes = {
+					FABA14C0285E65EF00C9B82F = {
+						CreatedOnToolsVersion = 13.2.1;
+					};
+					FABA14D5285E65F100C9B82F = {
+						CreatedOnToolsVersion = 13.2.1;
+						TestTargetID = FABA14C0285E65EF00C9B82F;
+					};
+					FABA14DF285E65F100C9B82F = {
+						CreatedOnToolsVersion = 13.2.1;
+						TestTargetID = FABA14C0285E65EF00C9B82F;
+					};
+				};
+			};
+			buildConfigurationList = FABA14BC285E65EF00C9B82F /* Build configuration list for PBXProject "IMDB" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FABA14B8285E65EF00C9B82F;
+			productRefGroup = FABA14C2285E65EF00C9B82F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FABA14C0285E65EF00C9B82F /* IMDB */,
+				FABA14D5285E65F100C9B82F /* IMDBTests */,
+				FABA14DF285E65F100C9B82F /* IMDBUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FABA14BF285E65EF00C9B82F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FABA14CC285E65F100C9B82F /* Preview Assets.xcassets in Resources */,
+				FABA14C9285E65F100C9B82F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FABA14D4285E65F100C9B82F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FABA14DE285E65F100C9B82F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0945D08BA660F4986CCFD7FB /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-IMDB-IMDBUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		1CAF76060E414BA213CF3A00 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IMDB/Pods-IMDB-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IMDB/Pods-IMDB-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-IMDB/Pods-IMDB-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		72A344E5D65FDFDD8CFD7771 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-IMDBTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D3922BC100B24D8CC7F004A1 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IMDB-IMDBUITests/Pods-IMDB-IMDBUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IMDB-IMDBUITests/Pods-IMDB-IMDBUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-IMDB-IMDBUITests/Pods-IMDB-IMDBUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D5BD1114B71ECBC00EF8D963 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-IMDB-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FABA14BD285E65EF00C9B82F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FABA1509285F90CB00C9B82F /* FavouritesListRow.swift in Sources */,
+				FABA14F6285E6D2600C9B82F /* MovieListViewRow.swift in Sources */,
+				FABA14F4285E6A8F00C9B82F /* MovieListViewModel.swift in Sources */,
+				FABA14F8285E6E2B00C9B82F /* Models.swift in Sources */,
+				FABA14C7285E65EF00C9B82F /* MovieListView.swift in Sources */,
+				FABA14FE285E70E200C9B82F /* APIService.swift in Sources */,
+				FABA14C5285E65EF00C9B82F /* IMDBApp.swift in Sources */,
+				FABA1503285E71CE00C9B82F /* Constants.swift in Sources */,
+				FABA1506285E798700C9B82F /* FavouriteMoviesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FABA14D2285E65F100C9B82F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FABA150B285FAF8400C9B82F /* APIServiceTests.swift in Sources */,
+				FABA14DB285E65F100C9B82F /* IMDBTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FABA14DC285E65F100C9B82F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FABA14E7285E65F200C9B82F /* IMDBUITestsLaunchTests.swift in Sources */,
+				FABA14E5285E65F100C9B82F /* IMDBUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FABA14D8285E65F100C9B82F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FABA14C0285E65EF00C9B82F /* IMDB */;
+			targetProxy = FABA14D7285E65F100C9B82F /* PBXContainerItemProxy */;
+		};
+		FABA14E2285E65F100C9B82F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FABA14C0285E65EF00C9B82F /* IMDB */;
+			targetProxy = FABA14E1285E65F100C9B82F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FABA14E8285E65F200C9B82F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FABA14E9285E65F200C9B82F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FABA14EB285E65F200C9B82F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8D829D860AC388D527CDA316 /* Pods-IMDB.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"IMDB/Preview Content\"";
+				DEVELOPMENT_TEAM = Q2ZS4CBGES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IMDB/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sprintsols.IMDB;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FABA14EC285E65F200C9B82F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E2675DE1F3740110EB395AE6 /* Pods-IMDB.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"IMDB/Preview Content\"";
+				DEVELOPMENT_TEAM = Q2ZS4CBGES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IMDB/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sprintsols.IMDB;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FABA14EE285E65F200C9B82F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5AD8CDCCC4096A18F82DB414 /* Pods-IMDBTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sprintsols.IMDBTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IMDB.app/IMDB";
+			};
+			name = Debug;
+		};
+		FABA14EF285E65F200C9B82F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FC28C9AF0E8328DDA8F996A4 /* Pods-IMDBTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sprintsols.IMDBTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IMDB.app/IMDB";
+			};
+			name = Release;
+		};
+		FABA14F1285E65F200C9B82F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5F39A263DF8677FBF7317DA6 /* Pods-IMDB-IMDBUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sprintsols.IMDBUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IMDB;
+			};
+			name = Debug;
+		};
+		FABA14F2285E65F200C9B82F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0ACA9C6BCEDA5E506ED7BB06 /* Pods-IMDB-IMDBUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sprintsols.IMDBUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IMDB;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FABA14BC285E65EF00C9B82F /* Build configuration list for PBXProject "IMDB" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FABA14E8285E65F200C9B82F /* Debug */,
+				FABA14E9285E65F200C9B82F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FABA14EA285E65F200C9B82F /* Build configuration list for PBXNativeTarget "IMDB" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FABA14EB285E65F200C9B82F /* Debug */,
+				FABA14EC285E65F200C9B82F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FABA14ED285E65F200C9B82F /* Build configuration list for PBXNativeTarget "IMDBTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FABA14EE285E65F200C9B82F /* Debug */,
+				FABA14EF285E65F200C9B82F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FABA14F0285E65F200C9B82F /* Build configuration list for PBXNativeTarget "IMDBUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FABA14F1285E65F200C9B82F /* Debug */,
+				FABA14F2285E65F200C9B82F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FABA14B9285E65EF00C9B82F /* Project object */;
+}
